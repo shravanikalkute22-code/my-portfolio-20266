@@ -1,0 +1,4 @@
+Certificate PDFs
+----------------
+The portfolio page includes a Certificates section, but the six original certificate PDF attachments could not be copied into this archive because the file service denied access during packaging.
+Please re-upload the six certificate PDFs to have them included as actual downloadable files under assets/certificates/.
